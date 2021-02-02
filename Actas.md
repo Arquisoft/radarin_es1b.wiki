@@ -1,5 +1,5 @@
 # 02/02/2021
-Asisten a la reunion
+Asisten a la reunion:
  - Guillermo Astorga Manzanal
  - Alejandro Álvarez Varela
  - Manuel Arroyo García 
