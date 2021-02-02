@@ -6,6 +6,7 @@ Asisten a la reunion:
  - Beatriz Arbizu Ramírez
  - Alberto Freije Carballo
  - Samuel Rodríguez Ares
+ - Xurde García Fernández
 
 Se estudian las tecnologías usadas, programos una dinámica para compartir entre los miembros del equipo la mayor cantidad de información online para tener una iniciación y familiriarización veloz.
 
