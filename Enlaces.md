@@ -6,3 +6,5 @@ https://nodejs.org/en/
 Introducción a Docker con Node.js https://nodejs.org/en/docs/guides/nodejs-docker-webapp/
 
 Qué es el proyecto SOLID de descentralización web y cómo dar los primeros pasos https://www.freecodecamp.org/news/an-introduction-to-solid-tim-berners-lees-new-re-decentralized-web-25d6b78c523b/
+
+Tutorial para crear una app compatible con SOLID https://solid.inrupt.com/docs/app-on-your-lunch-break
