@@ -10,3 +10,5 @@ Qué es el proyecto SOLID de descentralización web y cómo dar los primeros pas
 Tutorial para crear una app compatible con SOLID https://solid.inrupt.com/docs/app-on-your-lunch-break
 
 Guía rápida introductoria al desarrollo de aplicaciones con React Native https://www.tutorialspoint.com/react_native/react_native_quick_guide.htm
+
+Comandos básicos de npm https://nodesource.com/blog/an-absolute-beginners-guide-to-using-npm/
