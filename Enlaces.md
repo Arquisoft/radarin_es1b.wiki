@@ -31,3 +31,6 @@ Guía rápida introductoria al desarrollo de aplicaciones con React Native https
 Tutorial de React https://es.reactjs.org/tutorial/tutorial.html
 
 Video tutorial desde cero (creación de una app sencilla) https://www.youtube.com/watch?v=Ke90Tje7VS0
+
+### **Heroku**
+Primeros pasos para desarrollar aplicaciones Node.js en Heroku https://devcenter.heroku.com/articles/getting-started-with-nodejs
