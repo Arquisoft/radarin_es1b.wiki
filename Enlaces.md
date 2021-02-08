@@ -6,6 +6,8 @@
 Instalación de npm y js (fichero LTS 14.15.4)
 https://nodejs.org/en/
 
+¿Que es Node.js? https://nodejs.org/es/about/
+
 Introducción a Docker con Node.js https://nodejs.org/en/docs/guides/nodejs-docker-webapp/
 
 Comandos básicos de npm https://nodesource.com/blog/an-absolute-beginners-guide-to-using-npm/
