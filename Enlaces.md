@@ -34,6 +34,8 @@ Tutorial de React https://es.reactjs.org/tutorial/tutorial.html
 
 Video tutorial desde cero (creación de una app sencilla) https://www.youtube.com/watch?v=Ke90Tje7VS0
 
+Agregar React a un sitio web https://nodejs.org/es/about/
+
 ### **Heroku**
 Primeros pasos para desarrollar aplicaciones Node.js en Heroku https://devcenter.heroku.com/articles/getting-started-with-nodejs
 Tutorial escrito para los comandos (casi lo mismo que el tutorial pero mejor para buscar los comandos): https://docs.mikelgoig.com/nodejs/despliegue-en-heroku.html y https://diego.com.es/iniciar-un-proyecto-php-en-heroku
