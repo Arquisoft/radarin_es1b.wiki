@@ -29,3 +29,5 @@ Primeros pasos con solid https://solidproject.org//developers/tutorials/getting-
 Guía rápida introductoria al desarrollo de aplicaciones con React Native https://www.tutorialspoint.com/react_native/react_native_quick_guide.htm
 
 Tutorial de React https://es.reactjs.org/tutorial/tutorial.html
+
+Video tutorial desde cero (creación de una app sencilla) https://www.youtube.com/watch?v=Ke90Tje7VS0
