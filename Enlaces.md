@@ -35,4 +35,4 @@ Video tutorial desde cero (creación de una app sencilla) https://www.youtube.co
 ### **Heroku**
 Primeros pasos para desarrollar aplicaciones Node.js en Heroku https://devcenter.heroku.com/articles/getting-started-with-nodejs
 Tutorial escrito para los comandos (casi lo mismo que el tutorial pero mejor para buscar los comandos): https://docs.mikelgoig.com/nodejs/despliegue-en-heroku.html y https://diego.com.es/iniciar-un-proyecto-php-en-heroku
-Comandos de Heroku: https://devcenter.heroku.com/articles/heroku-cli-commands
+Comandos de Heroku (sin mucha explicación, tipo help de linux): https://devcenter.heroku.com/articles/heroku-cli-commands
