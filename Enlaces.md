@@ -1,6 +1,6 @@
 # Enlaces de ayuda e iniciación a los entornos
 
-### NODE.js
+### **NODE.js**
 Instalación de npm y js (fichero LTS 14.15.4)
 https://nodejs.org/en/
 
@@ -10,14 +10,14 @@ Comandos básicos de npm https://nodesource.com/blog/an-absolute-beginners-guide
 
 Estructura y módulos básicos de Node.js https://nodejs.dev/learn
 
-### SOLID
+### **SOLID**
 Qué es el proyecto SOLID de descentralización web y cómo dar los primeros pasos https://www.freecodecamp.org/news/an-introduction-to-solid-tim-berners-lees-new-re-decentralized-web-25d6b78c523b/
 
 Tutorial para crear una app compatible con SOLID https://solid.inrupt.com/docs/app-on-your-lunch-break
 
 Primeros pasos con solid https://solidproject.org//developers/tutorials/getting-started
 
-### React
+### **React**
 Guía rápida introductoria al desarrollo de aplicaciones con React Native https://www.tutorialspoint.com/react_native/react_native_quick_guide.htm
 
 Tutorial de React https://es.reactjs.org/tutorial/tutorial.html
