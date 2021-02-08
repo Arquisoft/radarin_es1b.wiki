@@ -10,6 +10,8 @@ Comandos básicos de npm https://nodesource.com/blog/an-absolute-beginners-guide
 
 Estructura y módulos básicos de Node.js https://nodejs.dev/learn
 
+***
+
 ### **SOLID**
 Qué es el proyecto SOLID de descentralización web y cómo dar los primeros pasos https://www.freecodecamp.org/news/an-introduction-to-solid-tim-berners-lees-new-re-decentralized-web-25d6b78c523b/
 
