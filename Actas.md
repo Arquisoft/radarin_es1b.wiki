@@ -15,7 +15,7 @@ Reunir información, colaborativamente, sobre las tecnologías; con el objetivo 
 
 
 
-#09/02/2021
+# 09/02/2021
 Asisten a la reunion:
  - Guillermo Astorga Manzanal
  - Alejandro Álvarez Varela
