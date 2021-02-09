@@ -12,3 +12,20 @@ Se estudian las tecnologías usadas, programos una dinámica para compartir entr
 
 Objetivos:
 Reunir información, colaborativamente, sobre las tecnologías; con el objetivo de estar preparados para el comienzo de desarrollo.
+
+
+
+#09/02/2021
+Asisten a la reunion:
+ - Guillermo Astorga Manzanal
+ - Alejandro Álvarez Varela
+ - Manuel Arroyo García 
+ - Beatriz Arbizu Ramírez
+ - Alberto Freije Carballo
+ - Samuel Rodríguez Ares
+ - Xurde García Fernández
+
+Estudiamos cómo y qué vamos a incluir en la documentación; y, brevemente, qué software y entornos vamos a emplear. Se reparten tareas: 1 punto de la documentacion a cada dos miembros a excepción del punto 4. 
+
+Objetivos:
+Completar los primeros 4 puntos de la documentación, a dos semanas vista.
