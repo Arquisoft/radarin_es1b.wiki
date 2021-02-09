@@ -29,10 +29,8 @@ Estudiamos cómo y qué vamos a incluir en la documentación; y, brevemente, qu�
 
 Objetivos:
 Completar los primeros 4 puntos de la documentación, a dos semanas vista.
+
 Apartado 1: https://github.com/Arquisoft/radarin_es1b/issues/1
-
 Apartado 2: https://github.com/Arquisoft/radarin_es1b/issues/2
-
 Apartado 3: https://github.com/Arquisoft/radarin_es1b/issues/3
-
 Apartado 4: https://github.com/Arquisoft/radarin_es1b/issues/4
