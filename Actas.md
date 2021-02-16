@@ -34,3 +34,18 @@ Apartado 1: https://github.com/Arquisoft/radarin_es1b/issues/1
 Apartado 2: https://github.com/Arquisoft/radarin_es1b/issues/2
 Apartado 3: https://github.com/Arquisoft/radarin_es1b/issues/3
 Apartado 4: https://github.com/Arquisoft/radarin_es1b/issues/4
+
+# 16/02/2021
+Asisten a la reunion:
+ - Guillermo Astorga Manzanal
+ - Alejandro Álvarez Varela
+ - Manuel Arroyo García 
+ - Beatriz Arbizu Ramírez
+ - Alberto Freije Carballo
+ - Samuel Rodríguez Ares
+ - Xurde García Fernández
+
+Hoy hemos debatido sobre que apartados opcionales vamos a hacer del proyecto y hemos hablado de como se almacenaría la información en el POD del usuario. Finalmente, nos hemos repartido los 7 apartados restantes de la documentación.
+
+Objetivos:
+Completar los la documentación para la próxima reunión.
