@@ -49,3 +49,17 @@ Hoy hemos debatido sobre que apartados opcionales vamos a hacer del proyecto y h
 
 Objetivos:
 Completar los la documentación para la próxima reunión.
+
+# 22/02/2021
+Asisten a la reunión:
+ - Alejandro Álvarez Varela
+ - Manuel Arroyo García 
+ - Beatriz Arbizu Ramírez
+ - Alberto Freije Carballo
+ - Samuel Rodríguez Ares
+ - Xurde García Fernández
+
+Hoy se ha discutido sobre la decisión de partir de un escenario Greenfield o Legacy. Así mismo, se han corregido algunos fallos de la documentación existente y se han creado los issues correspondientes a las contribuciones de cada integrante de cara a la primera entrega.
+
+Objetivos:
+Todos los miembros deben revisar la documentación de cara a la defensa que tendrá lugar el próximo día 23 de febrero.
