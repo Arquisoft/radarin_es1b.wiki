@@ -52,6 +52,7 @@ Completar los la documentación para la próxima reunión.
 
 # 22/02/2021
 Asisten a la reunión:
+ - Guillermo Astorga Manzanal (se incorporó más tarde)
  - Alejandro Álvarez Varela
  - Manuel Arroyo García 
  - Beatriz Arbizu Ramírez
