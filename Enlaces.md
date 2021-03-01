@@ -14,6 +14,7 @@ Comandos básicos de npm https://nodesource.com/blog/an-absolute-beginners-guide
 
 Estructura y módulos básicos de Node.js https://nodejs.dev/learn
 
+Notificaciones con node.js https://stackoverflow.com/questions/49211083/how-to-send-notifications-from-node-js-server-to-android-client/49212373
 
 ***
 
