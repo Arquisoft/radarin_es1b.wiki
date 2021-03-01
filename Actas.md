@@ -76,5 +76,10 @@ Asisten a la reunión:
 
 Se ha procedido a corregir las issues correspondientes a los defectos encontrados durante la primera revisión de la Documentación del proyecto. Así mismo, se ha debatido sobre la base de datos a utilizar, aunque la decisión todavía no es definitiva.
 
+Issues cerrados:
+- https://github.com/Arquisoft/radarin_es1b/issues/23
+- https://github.com/Arquisoft/radarin_es1b/issues/31
+- https://github.com/Arquisoft/radarin_es1b/issues/32
+
 Objetivos:
 Todos los miembros deben haber corregido los issues correspondientes a sus contribuciones realizadas de cara a la próxima sesión de Prácticas.
