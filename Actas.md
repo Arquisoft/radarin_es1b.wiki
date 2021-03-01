@@ -80,6 +80,7 @@ Issues cerrados:
 - [#23](https://github.com/Arquisoft/radarin_es1b/issues/23)
 - [#31](https://github.com/Arquisoft/radarin_es1b/issues/31)
 - [#32](https://github.com/Arquisoft/radarin_es1b/issues/32)
+- [#36](https://github.com/Arquisoft/radarin_es1b/issues/36)
 
 Objetivos:
 Todos los miembros deben haber corregido los issues correspondientes a sus contribuciones realizadas de cara a la próxima sesión de Prácticas.
