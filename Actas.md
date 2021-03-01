@@ -64,3 +64,17 @@ Hoy se ha discutido sobre la decisión de partir de un escenario Greenfield o Le
 
 Objetivos:
 Todos los miembros deben revisar la documentación de cara a la defensa que tendrá lugar el próximo día 23 de febrero.
+
+# 01/03/2021
+Asisten a la reunión:
+ - Guillermo Astorga Manzanal
+ - Alejandro Álvarez Varela
+ - Manuel Arroyo García 
+ - Beatriz Arbizu Ramírez
+ - Samuel Rodríguez Ares
+ - Xurde García Fernández
+
+Se ha procedido a corregir las issues correspondientes a los defectos encontrados durante la primera revisión de la Documentación del proyecto. Así mismo, se ha debatido sobre la base de datos a utilizar, aunque la decisión todavía no es definitiva.
+
+Objetivos:
+Todos los miembros deben haber corregido los issues correspondientes a sus contribuciones realizadas de cara a la próxima sesión de Prácticas.
