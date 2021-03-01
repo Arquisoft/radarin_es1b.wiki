@@ -81,6 +81,7 @@ Issues cerrados:
 - [#31](https://github.com/Arquisoft/radarin_es1b/issues/31)
 - [#32](https://github.com/Arquisoft/radarin_es1b/issues/32)
 - [#33](https://github.com/Arquisoft/radarin_es1b/issues/33)
+- [#34](https://github.com/Arquisoft/radarin_es1b/issues/34)
 - [#36](https://github.com/Arquisoft/radarin_es1b/issues/36)
 
 Objetivos:
