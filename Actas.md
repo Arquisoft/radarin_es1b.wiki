@@ -117,4 +117,6 @@ Objetivos:
 El objetivo de hoy ha sido identificar las partes a implementar de cara a la presentación de dos semanas, plasmarlas en Epics y repartirlas entre los miembros.
 
 Issues abiertas hoy:
-#42
+- [#40](https://github.com/Arquisoft/radarin_es1b/issues/40) Samuel y Manuel.
+- [#41](https://github.com/Arquisoft/radarin_es1b/issues/41) Samuel y Manuel.
+- [#42](https://github.com/Arquisoft/radarin_es1b/issues/42) Samuel y Manuel.
