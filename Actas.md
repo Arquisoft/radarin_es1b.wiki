@@ -117,3 +117,4 @@ Objetivos:
 El objetivo de hoy ha sido identificar las partes a implementar de cara a la presentación de dos semanas, plasmarlas en Epics y repartirlas entre los miembros.
 
 Issues abiertas hoy:
+#42
