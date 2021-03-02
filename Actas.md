@@ -78,7 +78,7 @@ Asisten a la reunión:
 Se ha procedido a corregir las issues correspondientes a los defectos encontrados durante la primera revisión de la Documentación del proyecto. Así mismo, se ha debatido sobre la base de datos a utilizar, aunque la decisión todavía no es definitiva.
 
 Issues cerrados:
-- [#4](https://github.com/Arquisoft/radarin_es1b/issues/4)
+- Documentación apartado 2 ([#4](https://github.com/Arquisoft/radarin_es1b/issues/4))
 - [#6](https://github.com/Arquisoft/radarin_es1b/issues/6)
 - [#17](https://github.com/Arquisoft/radarin_es1b/issues/17)
 - [#18](https://github.com/Arquisoft/radarin_es1b/issues/18)
