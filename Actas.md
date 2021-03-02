@@ -79,25 +79,24 @@ Se ha procedido a corregir las issues correspondientes a los defectos encontrado
 
 Issues cerrados:
 - Documentación apartado 2 ([#4](https://github.com/Arquisoft/radarin_es1b/issues/4))
-- [#6](https://github.com/Arquisoft/radarin_es1b/issues/6)
-- [#17](https://github.com/Arquisoft/radarin_es1b/issues/17)
-- [#18](https://github.com/Arquisoft/radarin_es1b/issues/18)
-- [#20](https://github.com/Arquisoft/radarin_es1b/issues/20)
-- [#21](https://github.com/Arquisoft/radarin_es1b/issues/21)
-- [#22](https://github.com/Arquisoft/radarin_es1b/issues/22)
-- [#23](https://github.com/Arquisoft/radarin_es1b/issues/23)
-- [#24](https://github.com/Arquisoft/radarin_es1b/issues/24)
-- [#26](https://github.com/Arquisoft/radarin_es1b/issues/25)
-- [#26](https://github.com/Arquisoft/radarin_es1b/issues/26)
-- [#27](https://github.com/Arquisoft/radarin_es1b/issues/27)
-- [#28](https://github.com/Arquisoft/radarin_es1b/issues/28)
-- [#29](https://github.com/Arquisoft/radarin_es1b/issues/29)
-- [#30](https://github.com/Arquisoft/radarin_es1b/issues/30)
-- [#31](https://github.com/Arquisoft/radarin_es1b/issues/31)
-- [#32](https://github.com/Arquisoft/radarin_es1b/issues/32)
-- [#33](https://github.com/Arquisoft/radarin_es1b/issues/33)
-- [#34](https://github.com/Arquisoft/radarin_es1b/issues/34)
-- [#36](https://github.com/Arquisoft/radarin_es1b/issues/36)
+- Documentación apartado 9 ([#6](https://github.com/Arquisoft/radarin_es1b/issues/6))
+- Documentación apartado 5 ([#17](https://github.com/Arquisoft/radarin_es1b/issues/17))
+- Mover Heroku a Restricciones organizativas ([#20](https://github.com/Arquisoft/radarin_es1b/issues/20))
+- Matizar las Reuniones como Restricciones organizativas. ([#21](https://github.com/Arquisoft/radarin_es1b/issues/21))
+- Considerar Git (repositorio) como Restricción organizativa ([#22](https://github.com/Arquisoft/radarin_es1b/issues/22))
+- Leyenda en Diagrama del punto 3 de la Documentación ([#23](https://github.com/Arquisoft/radarin_es1b/issues/23))
+- Bidireccionalidad en Diagrama del punto 3 de la Documentación ([#24](https://github.com/Arquisoft/radarin_es1b/issues/24))
+- Añadir un Diagrama en el punto 3.2 de la Documentación ([#25](https://github.com/Arquisoft/radarin_es1b/issues/25))
+- Considerar SOLID como algo diferente a una decisión tecnológica ([#26](https://github.com/Arquisoft/radarin_es1b/issues/26))
+- Extender y mejorar el punto 5 de la Documentación ([#27](https://github.com/Arquisoft/radarin_es1b/issues/27))
+- Revisar el punto 6 de la Documentación ([#28](https://github.com/Arquisoft/radarin_es1b/issues/28))
+- Mejorar el Diagrama MVC (7.1) y posible conversión a Diagrama de despliegue ([#29](https://github.com/Arquisoft/radarin_es1b/issues/29))
+- Existen elementos redundantes en el punto 8 de la Documentación ([#30](https://github.com/Arquisoft/radarin_es1b/issues/30))
+- Eliminar SOLID y Docker del conjunto de Decisiones de Diseño ([#31](https://github.com/Arquisoft/radarin_es1b/issues/31))
+- Explicar código de colores en el Árbol de calidad ([#32](https://github.com/Arquisoft/radarin_es1b/issues/32))
+- Redefinir "Fecha de entrega" en Riesgos técnicos ([#33](https://github.com/Arquisoft/radarin_es1b/issues/33))
+- Considerar para Deudas técnicas qué desventajas pueden aparecer ([#34](https://github.com/Arquisoft/radarin_es1b/issues/34))
+- Añadir MongoDB como decisión de diseño ([#36](https://github.com/Arquisoft/radarin_es1b/issues/36))
 
 Objetivos:
 Todos los miembros deben haber corregido los issues correspondientes a sus contribuciones realizadas de cara a la próxima sesión de Prácticas.
@@ -119,9 +118,9 @@ Objetivos:
 El objetivo de hoy ha sido identificar las partes a implementar de cara a la presentación de dos semanas, plasmarlas en Epics y repartirlas entre los miembros.
 
 Issues abiertas hoy:
-- [#40](https://github.com/Arquisoft/radarin_es1b/issues/40) Samuel y Manuel.
-- [#41](https://github.com/Arquisoft/radarin_es1b/issues/41) Samuel y Manuel.
-- [#42](https://github.com/Arquisoft/radarin_es1b/issues/42) Samuel y Manuel.
-- [#44](https://github.com/Arquisoft/radarin_es1b/issues/44) Guillermo y Beatriz.
-- [#45](https://github.com/Arquisoft/radarin_es1b/issues/45) Guillermo y Beatriz.
-- [#37](https://github.com/Arquisoft/radarin_es1b/issues/37), [#38](https://github.com/Arquisoft/radarin_es1b/issues/38), [#39](https://github.com/Arquisoft/radarin_es1b/issues/39) Guillermo.
+- Implementar la vista del mapa con las ubicaciones ([#40](https://github.com/Arquisoft/radarin_es1b/issues/40)) Samuel y Manuel.
+- Implementar la lógica de acceso a datos para el mapa ([#41](https://github.com/Arquisoft/radarin_es1b/issues/41)) Samuel y Manuel.
+- Comunicar la vista del mapa con la lógica de negocio ([#42](https://github.com/Arquisoft/radarin_es1b/issues/42)) Samuel y Manuel.
+- Front-end de la lista de amigos ([#44](https://github.com/Arquisoft/radarin_es1b/issues/44)) Guillermo y Beatriz.
+- Implementar la gestión de amigos (añadir, eliminar) ([#45](https://github.com/Arquisoft/radarin_es1b/issues/45)) Guillermo y Beatriz.
+- Añadir orden de acciones en el diagrama del punto 3.1 de la documentación ([#37](https://github.com/Arquisoft/radarin_es1b/issues/37)), Añadir MongoDB en el diagrama del punto 7 de la documentación ([#38](https://github.com/Arquisoft/radarin_es1b/issues/38)), Añadir MongoDB punto 7.1 y aclaraciones textuales ([#39](https://github.com/Arquisoft/radarin_es1b/issues/39)) Guillermo.
