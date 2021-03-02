@@ -73,6 +73,7 @@ Asisten a la reunión:
  - Beatriz Arbizu Ramírez
  - Samuel Rodríguez Ares
  - Xurde García Fernández
+ - Alberto Freije Carballo (acude más tarde)
 
 Se ha procedido a corregir las issues correspondientes a los defectos encontrados durante la primera revisión de la Documentación del proyecto. Así mismo, se ha debatido sobre la base de datos a utilizar, aunque la decisión todavía no es definitiva.
 
@@ -110,6 +111,7 @@ Asisten a la reunión:
  - Beatriz Arbizu Ramírez
  - Samuel Rodríguez Ares
  - Xurde García Fernández
+ - Alberto Freije Carballo
 
 Hoy hemos revisado la documentación con el profesor y hemos identificado nuevas cosas a arreglar. Además, hemos consolidado la decisión usar MongoDB como base de datos auxiliar y Jira como software para organizar el trabajo. 
 
