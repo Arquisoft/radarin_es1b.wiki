@@ -120,3 +120,4 @@ Issues abiertas hoy:
 - [#40](https://github.com/Arquisoft/radarin_es1b/issues/40) Samuel y Manuel.
 - [#41](https://github.com/Arquisoft/radarin_es1b/issues/41) Samuel y Manuel.
 - [#42](https://github.com/Arquisoft/radarin_es1b/issues/42) Samuel y Manuel.
+- [#42](https://github.com/Arquisoft/radarin_es1b/issues/42) Samuel y Manuel.
