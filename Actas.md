@@ -100,3 +100,20 @@ Issues cerrados:
 
 Objetivos:
 Todos los miembros deben haber corregido los issues correspondientes a sus contribuciones realizadas de cara a la próxima sesión de Prácticas.
+
+
+# 01/03/2021
+Asisten a la reunión:
+ - Guillermo Astorga Manzanal
+ - Alejandro Álvarez Varela
+ - Manuel Arroyo García 
+ - Beatriz Arbizu Ramírez
+ - Samuel Rodríguez Ares
+ - Xurde García Fernández
+
+Hoy hemos revisado la documentación con el profesor y hemos identificado nuevas cosas a arreglar. Además, hemos consolidado la decisión usar MongoDB como base de datos auxiliar y Jira como software para organizar el trabajo. 
+
+Objetivos:
+El objetivo de hoy ha sido identificar las partes a implementar de cara a la presentación de dos semanas, plasmarlas en Epics y repartirlas entre los miembros.
+
+Issues abiertas hoy:
