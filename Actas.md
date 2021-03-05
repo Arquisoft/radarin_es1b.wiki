@@ -124,3 +124,6 @@ Issues abiertas hoy:
 - Front-end de la lista de amigos ([#44](https://github.com/Arquisoft/radarin_es1b/issues/44)) Guillermo , Beatriz.
 - Implementar la gestión de amigos (añadir, eliminar) ([#45](https://github.com/Arquisoft/radarin_es1b/issues/45)) Guillermo , Beatriz.
 - Añadir orden de acciones en el diagrama del punto 3.1 de la documentación ([#37](https://github.com/Arquisoft/radarin_es1b/issues/37)), Añadir MongoDB en el diagrama del punto 7 de la documentación ([#38](https://github.com/Arquisoft/radarin_es1b/issues/38)), Añadir MongoDB punto 7.1 y aclaraciones textuales ([#39](https://github.com/Arquisoft/radarin_es1b/issues/39)) Guillermo.
+- Implementar registro de usuarios #47 Alberto, Alejandro y Xurde
+- Implmentar vista de perfil de usuario #48 Alberto, Alejandro y Xurde
+- Implementar búsqueda de usuarios #49 Alberto, Alejandro y Xurde
