@@ -121,6 +121,6 @@ Issues abiertas hoy:
 - Implementar la vista del mapa con las ubicaciones ([#40](https://github.com/Arquisoft/radarin_es1b/issues/40)) Samuel y Manuel.
 - Implementar la lógica de acceso a datos para el mapa ([#41](https://github.com/Arquisoft/radarin_es1b/issues/41)) Samuel y Manuel.
 - Comunicar la vista del mapa con la lógica de negocio ([#42](https://github.com/Arquisoft/radarin_es1b/issues/42)) Samuel y Manuel.
-- Front-end de la lista de amigos ([#44](https://github.com/Arquisoft/radarin_es1b/issues/44)) Guillermo , Beatriz y Alberto.
-- Implementar la gestión de amigos (añadir, eliminar) ([#45](https://github.com/Arquisoft/radarin_es1b/issues/45)) Guillermo , Beatriz y Alberto.
+- Front-end de la lista de amigos ([#44](https://github.com/Arquisoft/radarin_es1b/issues/44)) Guillermo , Beatriz.
+- Implementar la gestión de amigos (añadir, eliminar) ([#45](https://github.com/Arquisoft/radarin_es1b/issues/45)) Guillermo , Beatriz.
 - Añadir orden de acciones en el diagrama del punto 3.1 de la documentación ([#37](https://github.com/Arquisoft/radarin_es1b/issues/37)), Añadir MongoDB en el diagrama del punto 7 de la documentación ([#38](https://github.com/Arquisoft/radarin_es1b/issues/38)), Añadir MongoDB punto 7.1 y aclaraciones textuales ([#39](https://github.com/Arquisoft/radarin_es1b/issues/39)) Guillermo.
