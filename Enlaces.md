@@ -41,6 +41,8 @@ Pequeño tutorial de React y diversas funciones (ejemplo diseñar React con CSS)
 
 Introducción a React Native https://reactnative.dev/docs/getting-started
 
+Tutorial corto para aprender lo básico de React : https://www.youtube.com/watch?v=vAvCcjSAGDY&list=PLBdkl5-ytBTxW2cYWKC9IXmCJrIJ5cUGp&index=6&ab_channel=VictorRoblesWEB
+
 ### **Heroku**
 Primeros pasos para desarrollar aplicaciones Node.js en Heroku https://devcenter.heroku.com/articles/getting-started-with-nodejs
 
