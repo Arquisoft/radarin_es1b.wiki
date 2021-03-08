@@ -25,9 +25,9 @@ Qué es el proyecto SOLID de descentralización web y cómo dar los primeros pas
 
 Tutorial para crear una app compatible con SOLID https://solid.inrupt.com/docs/app-on-your-lunch-break
 
-Primeros pasos con solid https://solidproject.org//developers/tutorials/getting-started
+Primeros pasos con SOLID https://solidproject.org//developers/tutorials/getting-started
 
-Ejemplos de codigo Solid con React https://github.com/solid/react-components
+Ejemplos de código SOLID con React https://github.com/solid/react-components
 
 
 ***
