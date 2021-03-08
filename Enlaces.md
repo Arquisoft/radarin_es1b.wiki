@@ -27,6 +27,8 @@ Tutorial para crear una app compatible con SOLID https://solid.inrupt.com/docs/a
 
 Primeros pasos con solid https://solidproject.org//developers/tutorials/getting-started
 
+Ejemplos de codigo Solid con React https://github.com/solid/react-components
+
 
 ***
 
