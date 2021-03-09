@@ -15,6 +15,7 @@ Comandos básicos de npm https://nodesource.com/blog/an-absolute-beginners-guide
 Estructura y módulos básicos de Node.js https://nodejs.dev/learn
 
 Notificaciones con node.js https://stackoverflow.com/questions/49211083/how-to-send-notifications-from-node-js-server-to-android-client/49212373
+https://shockoe.com/ideas/development/creating-a-push-notification-server-with-node-js/
 
 Pushsafer > Notificaciones push con Node.js https://www.pushsafer.com/en/nodejs
 
