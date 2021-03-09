@@ -132,7 +132,7 @@ Issues abiertas hoy:
 
 
 
-# 01/03/2021
+# 09/03/2021
 Asisten a la reunión:
  - Guillermo Astorga Manzanal
  - Alejandro Álvarez Varela
