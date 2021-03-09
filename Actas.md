@@ -142,4 +142,4 @@ Asisten a la reunión:
  - Xurde García Fernández
  - Alberto Freije Carballo
 
-Hoy hemos creado los perfiles de solid de todos los miembros del grupo y nos hemos añadido como amigos. Además, hemos intentando desplegar la aplicación e indagado un poco en la estructura y dependencias de la misma.
+Hoy hemos creado los perfiles de solid de todos los miembros del grupo y nos hemos añadido como amigos. Además, hemos intentando desplegar la aplicación e indagado un poco en la estructura y dependencias de la misma. Estuvimos estudiando, también, cómo conectar MongoDB Atlas con mongoose.
