@@ -127,3 +127,19 @@ Issues abiertas hoy:
 - Implementar registro de usuarios ([#47](https://github.com/Arquisoft/radarin_es1b/issues/47)) Alberto, Alejandro y Xurde
 - Implmentar vista de perfil de usuario ([#48](https://github.com/Arquisoft/radarin_es1b/issues/48)) Alberto, Alejandro y Xurde
 - Implementar búsqueda de usuarios ([#49](https://github.com/Arquisoft/radarin_es1b/issues/49)) Alberto, Alejandro y Xurde
+
+
+
+
+
+# 01/03/2021
+Asisten a la reunión:
+ - Guillermo Astorga Manzanal
+ - Alejandro Álvarez Varela
+ - Manuel Arroyo García 
+ - Beatriz Arbizu Ramírez
+ - Samuel Rodríguez Ares
+ - Xurde García Fernández
+ - Alberto Freije Carballo
+
+Hoy hemos creado los perfiles de solid de todos los miembros del grupo y nos hemos añadido como amigos. Además, hemos intentando desplegar la aplicación e indagado un poco en la estructura y dependencias de la misma.
