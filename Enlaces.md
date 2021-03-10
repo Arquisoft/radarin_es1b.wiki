@@ -46,6 +46,8 @@ Introducción a React Native https://reactnative.dev/docs/getting-started
 
 Tutorial corto para aprender lo básico de React : https://www.youtube.com/watch?v=vAvCcjSAGDY&list=PLBdkl5-ytBTxW2cYWKC9IXmCJrIJ5cUGp&index=6&ab_channel=VictorRoblesWEB
 
+Curso para principiantes REACT : https://www.youtube.com/watch?v=zIY87vU33aA&ab_channel=Fazt
+
 ### **Heroku**
 Primeros pasos para desarrollar aplicaciones Node.js en Heroku https://devcenter.heroku.com/articles/getting-started-with-nodejs
 
