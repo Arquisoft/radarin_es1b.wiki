@@ -143,3 +143,12 @@ Asisten a la reunión:
  - Alberto Freije Carballo
 
 Hoy hemos creado los perfiles de solid de todos los miembros del grupo y nos hemos añadido como amigos. Además, hemos intentando desplegar la aplicación e indagado un poco en la estructura y dependencias de la misma. Estuvimos estudiando, también, cómo conectar MongoDB Atlas con mongoose.
+
+
+
+# 11/03/2021
+Asisten a la reunión:
+ - Guillermo Astorga Manzanal
+ - Beatriz Arbizu Ramírez
+
+Tratamos de entender la estructura de la aplicación. Busqueda de información complementaria. Estructuramos las responsabilidades de cada elemento de la aplicación relacionados a nuestras tareas a implementar.
