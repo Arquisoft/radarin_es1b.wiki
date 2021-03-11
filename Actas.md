@@ -157,3 +157,10 @@ Asisten a la reunión:
  - Beatriz Arbizu Ramírez
 
 Tratamos de entender la estructura de la aplicación. Busqueda de información complementaria. Estructuramos las responsabilidades de cada elemento de la aplicación relacionados a nuestras tareas a implementar.
+
+# 11/03/2021
+Asisten a la reunión:
+- Manuel Arroyo García
+- Samuel Rodríguez Ares
+
+Se ha añadido funcionalidad a la barra de navegación y se ha añadido una barra superior de título.
