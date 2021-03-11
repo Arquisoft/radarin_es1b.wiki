@@ -144,7 +144,12 @@ Asisten a la reunión:
 
 Hoy hemos creado los perfiles de solid de todos los miembros del grupo y nos hemos añadido como amigos. Además, hemos intentando desplegar la aplicación e indagado un poco en la estructura y dependencias de la misma. Estuvimos estudiando, también, cómo conectar MongoDB Atlas con mongoose.
 
+# 09/03/2021
+Asisten a la reunión:
+- Manuel Arroyo García
+- Samuel Rodríguez Ares
 
+En esta reunión se ha configurado la conexión a la base de datos y se ha comenzado a trabajar en la inclusión de una barra inferior de navegación.
 
 # 11/03/2021
 Asisten a la reunión:
