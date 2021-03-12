@@ -163,4 +163,14 @@ Asisten a la reunión:
 - Manuel Arroyo García
 - Samuel Rodríguez Ares
 
-Se ha añadido funcionalidad a la barra de navegación y se ha añadido una barra superior de título.
+Se ha añadido funcionalidad a la barra de navegación y se ha añadido una barra superior de título. Además, se ha creado un pequeño mapa básico interactivo.
+
+# 12/03/2021
+Asisten a la reunión:
+- Alejandro Álvarez Varela
+- Alberto Freije Carballo
+- Manuel Arroyo García
+- Samuel Rodríguez Ares
+- Xurde García Fernández
+
+Se ha procedido a comunicar la parte del inicio de sesión con la parte del mapa y la barra de navegación principales.
