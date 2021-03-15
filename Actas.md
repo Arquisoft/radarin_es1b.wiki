@@ -174,3 +174,10 @@ Asisten a la reunión:
 - Xurde García Fernández
 
 Se ha procedido a comunicar la parte del inicio de sesión con la parte del mapa y la barra de navegación principales.
+
+# 14/03/2021
+Asisten a la reunión
+- Manuel Arroyo García
+- Samuel Rodríguez Ares
+
+Se ha implementado la funcionalidad de detectar ubicación del usuario y se han creado consultas de actualización e inserción de localizaciones en la base de datos.
