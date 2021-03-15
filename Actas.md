@@ -176,8 +176,17 @@ Asisten a la reunión:
 Se ha procedido a comunicar la parte del inicio de sesión con la parte del mapa y la barra de navegación principales.
 
 # 14/03/2021
-Asisten a la reunión
+Asisten a la reunión:
 - Manuel Arroyo García
 - Samuel Rodríguez Ares
 
 Se ha implementado la funcionalidad de detectar ubicación del usuario y se han creado consultas de actualización e inserción de localizaciones en la base de datos.
+
+# 15/03/2021
+Asisten a la reunión:
+- Guillermo Astorga Manzanal
+- Beatriz Arbizu Ramírez
+- Manuel Arroyo García
+- Samuel Rodríguez Ares
+
+En esta reunión, previa a la demostración del primer prototipo del proyecto al cliente, se han solucionado algunos problemas de persistencia en base de datos y se ha discutido sobre la issue "No es posible recorrer lista de usuarios" ([#53](https://github.com/Arquisoft/radarin_es1b/issues/53)). Se ha procedido a juntar el código en una rama separada y revisar la documentación.
