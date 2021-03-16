@@ -188,5 +188,20 @@ Asisten a la reunión:
 - Beatriz Arbizu Ramírez
 - Manuel Arroyo García
 - Samuel Rodríguez Ares
+- Alejandro Álvarez Varela
+- Alberto Freije Carballo
+- Xurde García Fernández
 
 En esta reunión, previa a la demostración del primer prototipo del proyecto al cliente, se han solucionado algunos problemas de persistencia en base de datos y se ha discutido sobre la issue "No es posible recorrer lista de usuarios" ([#53](https://github.com/Arquisoft/radarin_es1b/issues/53)). Se ha procedido a juntar el código en una rama separada y revisar la documentación.
+
+# 16/03/2021
+Asisten a la reunión:
+- Guillermo Astorga Manzanal
+- Beatriz Arbizu Ramírez
+- Manuel Arroyo García
+- Samuel Rodríguez Ares
+- Alejandro Álvarez Varela
+- Alberto Freije Carballo
+- Xurde García Fernández
+
+Tras la revisión del primer prototipo de la arquitectura, se ha procedido a discutir sobre el issue de Guillermo y se ha repartido el trabajo de cara a la primera Release.
