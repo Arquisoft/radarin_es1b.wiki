@@ -209,7 +209,7 @@ Tras la revisión del primer prototipo de la arquitectura, se ha procedido a dis
 
 
 
-# 16/03/2021
+# 23/03/2021
 Asisten a la reunión:
 - Guillermo Astorga Manzanal
 - Beatriz Arbizu Ramírez
