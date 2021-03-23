@@ -205,3 +205,18 @@ Asisten a la reunión:
 - Xurde García Fernández
 
 Tras la revisión del primer prototipo de la arquitectura, se ha procedido a discutir sobre el issue de Guillermo y se ha repartido el trabajo de cara a la primera Release.
+
+
+
+
+# 16/03/2021
+Asisten a la reunión:
+- Guillermo Astorga Manzanal
+- Beatriz Arbizu Ramírez
+- Manuel Arroyo García
+- Samuel Rodríguez Ares
+- Alejandro Álvarez Varela
+- Alberto Freije Carballo
+- Xurde García Fernández
+
+Revisado cuanto se ajustan los criterios del anunciado de la practica a nuestro planteamiento de la misma, y ajustado debidamente. Seguimos con los planteamientos y el reparto de las historias de usuario que siguen activas de reuniones pasadas.
