@@ -220,3 +220,14 @@ Asisten a la reunión:
 - Xurde García Fernández
 
 Revisado cuanto se ajustan los criterios del anunciado de la practica a nuestro planteamiento de la misma, y ajustado debidamente. Seguimos con los planteamientos y el reparto de las historias de usuario que siguen activas de reuniones pasadas.
+
+# 04/04/2021
+Asisten a la reunión:
+- Samuel Rodríguez Ares
+- Manuel Arroyo García
+
+En esta reunión, los integrantes han avanzado en el desarrollo de la funcionalidad de mapa e interacción con amigos. Se ha integrado el módulo Geocode para así poder filtrar las ubicaciones de los amigos por país o región.
+
+Issues abiertos:
+
+Issues cerrados:
