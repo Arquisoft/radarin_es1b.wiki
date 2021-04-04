@@ -226,8 +226,10 @@ Asisten a la reunión:
 - Samuel Rodríguez Ares
 - Manuel Arroyo García
 
-En esta reunión, los integrantes han avanzado en el desarrollo de la funcionalidad de mapa e interacción con amigos. Se ha integrado el módulo Geocode para así poder filtrar las ubicaciones de los amigos por país o región.
+En esta reunión, los integrantes han avanzado en el desarrollo de la funcionalidad de mapa e interacción con amigos. Se ha integrado el módulo Geocode para así poder filtrar las ubicaciones de los amigos por país o región. Además, se ha implementado la actualización de localizaciones en la base de datos, se ha empezado a trabajar en el logo de la aplicación y se ha continuado investigando en la búsqueda de amigos.
 
 Issues abiertos:
+- ([#57](https://github.com/Arquisoft/radarin_es1b/issues/57))
 
 Issues cerrados:
+- ([#57](https://github.com/Arquisoft/radarin_es1b/issues/57))
