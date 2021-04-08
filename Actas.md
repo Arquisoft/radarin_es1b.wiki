@@ -233,3 +233,31 @@ Issues abiertos:
 
 Issues cerrados:
 - ([#57](https://github.com/Arquisoft/radarin_es1b/issues/57))
+
+# 06/04/2021
+Asisten a la reunión:
+- Guillermo Astorga Manzanal
+- Beatriz Arbizu Ramírez
+- Manuel Arroyo García
+- Samuel Rodríguez Ares
+- Alejandro Álvarez Varela
+- Alberto Freije Carballo
+- Xurde García Fernández
+
+En esta reunión, los integrantes han intentado realizar un despliegue y se han encontrado con problemas, por lo que el equipo ha investigado en dar con una solución. Además, se ha aclarado el reparto del trabajo y se ha discutido sobre los horarios de disponibilidad de cada miembro para organizar futuras reuniones de cara a la próxima entrega.
+
+# 08/04/2021
+Asisten a la reunión:
+- Beatriz Arbizu Ramírez
+- Manuel Arroyo García
+
+Se ha realizado el CRUD de amigos y se ha realizado una revisión completa de la arquitectura y toda la funcionalidad implementada hasta la fecha.
+
+Issues abiertos:
+
+# 08/04/2021
+Asisten a la reunión:
+- Samuel Rodríguez Ares
+- Manuel Arroyo García
+
+El principal objetivo de esta reunión es implementar la muestra de ubicaciones de los amigos en el mapa. Además, se ha empezado a trabajar en la funcionalidad de organización de encuentros.
