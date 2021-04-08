@@ -254,10 +254,15 @@ Asisten a la reunión:
 Se ha realizado el CRUD de amigos y se ha realizado una revisión completa de la arquitectura y toda la funcionalidad implementada hasta la fecha.
 
 Issues abiertos:
+- Problemas localización ([#59](https://github.com/Arquisoft/radarin_es1b/issues/59))
 
 # 08/04/2021
 Asisten a la reunión:
 - Samuel Rodríguez Ares
 - Manuel Arroyo García
 
-El principal objetivo de esta reunión es implementar la muestra de ubicaciones de los amigos en el mapa. Además, se ha empezado a trabajar en la funcionalidad de organización de encuentros.
+El principal objetivo de esta reunión ha sido implementar la muestra de ubicaciones de los amigos en el mapa.
+
+Issues abiertos:
+- Solucionar llamada a API /friends/locations/ ([#60](https://github.com/Arquisoft/radarin_es1b/issues/60))
+- Calcular nombre de usuario a partir de modelo de localizaciones ([#61](https://github.com/Arquisoft/radarin_es1b/issues/60))
