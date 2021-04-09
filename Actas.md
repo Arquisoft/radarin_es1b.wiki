@@ -266,3 +266,15 @@ El principal objetivo de esta reunión ha sido implementar la muestra de ubicaci
 Issues abiertos:
 - Solucionar llamada a API /friends/locations/ ([#60](https://github.com/Arquisoft/radarin_es1b/issues/60))
 - Calcular nombre de usuario a partir de modelo de localizaciones ([#61](https://github.com/Arquisoft/radarin_es1b/issues/60))
+
+# 09/04/2021
+Asisten a la reunión:
+- Samuel Rodríguez Ares
+- Manuel Arroyo García
+- Alberto Freije Carballo
+- Alejandro Álvarez Varela
+
+En esta reunión, los integrantes han trabajado en sus respectivas partes y se han ayudado entre sí frente a cualquier duda e inconveniente. Se ha solucionado el tratamiento de la promise, aunque ha aparecido un problema en el caso de Samuel que ha sido marcado como nueva issue. También se ha comenzado a trabajar en la organización de encuentros.
+
+Issues abiertos:
+- result.map is not a function ([#62](https://github.com/Arquisoft/radarin_es1b/issues/62))
