@@ -286,7 +286,7 @@ Asisten a la reunión:
 - Alberto Freije Carballo
 - Guillermo Astorga Manzanal
 
-En esta reunión, los integrantes han trabajado en sus respectivas partes y se han ayudado entre sí frente a cualquier duda e inconveniente. Se ha completado el registro de usuarios en radarin , asi como la función de añadir y eliminar amigos y se han corregido errores.
+En esta reunión, los integrantes han trabajado en sus respectivas partes y se han ayudado entre sí frente a cualquier duda e inconveniente. Se ha completado el registro de usuarios en radarin , asi como la función de añadir y eliminar amigos y se han corregido errores. Se continua trabajando en los encuentros y en mostrar nombres en los marcadores.
 
 Issues abiertos:
 - Registrar usuarios en radarin ([#65](https://github.com/Arquisoft/radarin_es1b/issues/65))
