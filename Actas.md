@@ -290,9 +290,9 @@ En esta reunión, los integrantes han trabajado en sus respectivas partes y se h
 
 Issues abiertos:
 - Registrar usuarios en radarin ([#65](https://github.com/Arquisoft/radarin_es1b/issues/65))
-- Solucionar que el mapa sobrepone a la barra inferior ([#64] https://github.com/Arquisoft/radarin_es1b/issues/64)
+- Solucionar que el mapa sobrepone a la barra inferior ([#64] (https://github.com/Arquisoft/radarin_es1b/issues/64))
 
 Issues cerrados:
 - Registrar usuarios en radarin ([#65](https://github.com/Arquisoft/radarin_es1b/issues/65))
-- Solucionar que el mapa sobrepone a la barra inferior ([#64] https://github.com/Arquisoft/radarin_es1b/issues/64)
+- Solucionar que el mapa sobrepone a la barra inferior ([#64] (https://github.com/Arquisoft/radarin_es1b/issues/64))
 - result.map is not a function ([#62](https://github.com/Arquisoft/radarin_es1b/issues/62))
