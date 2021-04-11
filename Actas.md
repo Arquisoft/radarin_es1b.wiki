@@ -278,3 +278,15 @@ En esta reunión, los integrantes han trabajado en sus respectivas partes y se h
 
 Issues abiertos:
 - result.map is not a function ([#62](https://github.com/Arquisoft/radarin_es1b/issues/62))
+
+# 11/04/2021
+Asisten a la reunión:
+- Samuel Rodríguez Ares
+- Manuel Arroyo García
+- Alberto Freije Carballo
+- Guillermo Astorga Manzanal
+
+En esta reunión, los integrantes han trabajado en sus respectivas partes y se han ayudado entre sí frente a cualquier duda e inconveniente. Se ha completado el registro de usuarios en radarin , asi como la función de añadir y eliminar amigos y se han corregido errores.
+
+Issues abiertos:
+- Registrar usuarios en radarin ([#65](https://github.com/Arquisoft/radarin_es1b/issues/65))
