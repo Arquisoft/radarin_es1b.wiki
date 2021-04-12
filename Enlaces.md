@@ -48,6 +48,8 @@ Tutorial corto para aprender lo básico de React : https://www.youtube.com/watch
 
 Curso para principiantes REACT : https://www.youtube.com/watch?v=zIY87vU33aA&ab_channel=Fazt
 
+Como pasar clases a hooks : https://openwebinars.net/blog/react-hooks-que-son-y-que-problemas-solucionan/
+
 ### **Heroku**
 Primeros pasos para desarrollar aplicaciones Node.js en Heroku https://devcenter.heroku.com/articles/getting-started-with-nodejs
 
