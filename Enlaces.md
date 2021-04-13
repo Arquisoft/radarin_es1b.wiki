@@ -38,6 +38,8 @@ Ejemplos de código SOLID con React https://github.com/solid/react-components
 
 Documentación en NPM https://www.npmjs.com/package/@solid/react/v/1.1.1
 
+LDflex https://solid.github.io/query-ldflex/
+
 ***
 
 ### **React**
