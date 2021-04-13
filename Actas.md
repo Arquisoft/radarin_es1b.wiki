@@ -320,4 +320,4 @@ Issues cerrados:
 [#53]
 [#55]
 [#58]
-[#72] 
+[#72] (https://github.com/Arquisoft/radarin_es1b/issues/72)
