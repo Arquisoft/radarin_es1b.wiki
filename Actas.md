@@ -311,13 +311,29 @@ Asisten a la reunión:
 En esta reunión,los integrantes han colaborado para tener el proyecto lo más completo posible. Se ha completado añadir y eliminar amigos, la lista de amigos bajo el nuevo planteamiento con mongoDB; Las etiquetas ahora Muestran nombres.
 
 Issues abiertos:
-
+[#68](https://github.com/Arquisoft/radarin_es1b/issues/68)
 Issues cerrados:
 [#44](https://github.com/Arquisoft/radarin_es1b/issues/44)
+
 [#45](https://github.com/Arquisoft/radarin_es1b/issues/45)
+
 [#46](https://github.com/Arquisoft/radarin_es1b/issues/46)
+
 [#48](https://github.com/Arquisoft/radarin_es1b/issues/48)
+
 [#53](https://github.com/Arquisoft/radarin_es1b/issues/53)
+
 [#55](https://github.com/Arquisoft/radarin_es1b/issues/55)
+
 [#58](https://github.com/Arquisoft/radarin_es1b/issues/58)
+
+[#66](https://github.com/Arquisoft/radarin_es1b/issues/66)
+
+[#67](https://github.com/Arquisoft/radarin_es1b/issues/67)
+
+[#71](https://github.com/Arquisoft/radarin_es1b/issues/71)
+
 [#72](https://github.com/Arquisoft/radarin_es1b/issues/72)
+
+[#73](https://github.com/Arquisoft/radarin_es1b/issues/73)
+
