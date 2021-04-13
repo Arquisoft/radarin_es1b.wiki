@@ -313,11 +313,11 @@ En esta reunión,los integrantes han colaborado para tener el proyecto lo más c
 Issues abiertos:
 
 Issues cerrados:
-[#44]
-[#45]
-[#46]
-[#48]
-[#53]
-[#55]
-[#58]
+[#44](https://github.com/Arquisoft/radarin_es1b/issues/44)
+[#45](https://github.com/Arquisoft/radarin_es1b/issues/45)
+[#46](https://github.com/Arquisoft/radarin_es1b/issues/46)
+[#48](https://github.com/Arquisoft/radarin_es1b/issues/48)
+[#53](https://github.com/Arquisoft/radarin_es1b/issues/53)
+[#55](https://github.com/Arquisoft/radarin_es1b/issues/55)
+[#58](https://github.com/Arquisoft/radarin_es1b/issues/58)
 [#72] (https://github.com/Arquisoft/radarin_es1b/issues/72)
