@@ -23,6 +23,8 @@ react-browser-notifications https://www.npmjs.com/package/react-browser-notifica
 
 Escapar infierno de las Promise:https://medium.com/@pyrolistical/how-to-get-out-of-promise-hell-8c20e0ab0513
 
+Cómo iterar por una Promise https://stackoverflow.com/questions/46842515/nodejs-how-to-iterate-with-a-promise
+
 ***
 
 ### **SOLID**
@@ -34,6 +36,7 @@ Primeros pasos con SOLID https://solidproject.org//developers/tutorials/getting-
 
 Ejemplos de código SOLID con React https://github.com/solid/react-components
 
+Documentación en NPM https://www.npmjs.com/package/@solid/react/v/1.1.1
 
 ***
 
@@ -54,9 +57,14 @@ Curso para principiantes REACT : https://www.youtube.com/watch?v=zIY87vU33aA&ab_
 
 Como pasar clases a hooks : https://openwebinars.net/blog/react-hooks-que-son-y-que-problemas-solucionan/
 
+Geocode https://www.npmjs.com/package/react-geocode
+
 ### **Heroku**
 Primeros pasos para desarrollar aplicaciones Node.js en Heroku https://devcenter.heroku.com/articles/getting-started-with-nodejs
 
 Tutorial escrito para los comandos (casi lo mismo que el tutorial pero mejor para buscar los comandos): https://docs.mikelgoig.com/nodejs/despliegue-en-heroku.html y https://diego.com.es/iniciar-un-proyecto-php-en-heroku
 
 Comandos de Heroku (sin mucha explicación, tipo help de linux): https://devcenter.heroku.com/articles/heroku-cli-commands
+
+### **Leaflet**
+Introducción a React-Leaflet https://react-leaflet.js.org/docs/start-introduction
