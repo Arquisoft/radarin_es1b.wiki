@@ -313,11 +313,11 @@ En esta reunión,los integrantes han colaborado para tener el proyecto lo más c
 Issues abiertos:
 
 Issues cerrados:
-#44 
-#45 
-#46
-#48 
-#53 
-#55 
-#58 
-#72 
+[#44]
+[#45]
+[#46]
+[#48]
+[#53]
+[#55]
+[#58]
+[#72] 
