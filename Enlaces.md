@@ -19,6 +19,8 @@ https://shockoe.com/ideas/development/creating-a-push-notification-server-with-n
 
 Pushsafer > Notificaciones push con Node.js https://www.pushsafer.com/en/nodejs
 
+react-browser-notifications https://www.npmjs.com/package/react-browser-notifications
+
 Escapar infierno de las Promise:https://medium.com/@pyrolistical/how-to-get-out-of-promise-hell-8c20e0ab0513
 
 ***
