@@ -312,6 +312,7 @@ En esta reunión,los integrantes han colaborado para tener el proyecto lo más c
 
 Issues abiertos:
 [#68](https://github.com/Arquisoft/radarin_es1b/issues/68)
+
 Issues cerrados:
 [#44](https://github.com/Arquisoft/radarin_es1b/issues/44)
 
@@ -336,4 +337,16 @@ Issues cerrados:
 [#72](https://github.com/Arquisoft/radarin_es1b/issues/72)
 
 [#73](https://github.com/Arquisoft/radarin_es1b/issues/73)
+
+
+# 20/04/2021 
+Asisten a la reunión:
+- Samuel Rodríguez Ares
+- Manuel Arroyo García
+- Guillermo Astorga Manzanal
+- Xurde García Fernández
+- Beatriz Arbizu Ramírez
+- Alejandro Álvarez Varela
+
+En esta reunión hemos: tratado el enfoque de las pruebas, comentado con el profesor un bug y fechado una clase de práctica de cara a la presentación.
 
