@@ -25,6 +25,7 @@ Escapar infierno de las Promise:https://medium.com/@pyrolistical/how-to-get-out-
 
 Cómo iterar por una Promise https://stackoverflow.com/questions/46842515/nodejs-how-to-iterate-with-a-promise
 
+
 ***
 
 ### **SOLID**
@@ -48,6 +49,8 @@ Guía rápida introductoria al desarrollo de aplicaciones con React Native https
 Tutorial de React https://es.reactjs.org/tutorial/tutorial.html
 
 Video tutorial desde cero (creación de una app sencilla) https://www.youtube.com/watch?v=Ke90Tje7VS0
+
+Notificaciones push: https://www.youtube.com/watch?v=gvN3SA3CaWE
 
 Pequeño tutorial de React y diversas funciones (ejemplo diseñar React con CSS) https://www.w3schools.com/react/default.asp
 
