@@ -350,3 +350,15 @@ Asisten a la reunión:
 
 En esta reunión hemos: tratado el enfoque de las pruebas, comentado con el profesor un bug y fechado una clase de práctica de cara a la presentación.
 
+# 21/04/2021 
+Asisten a la reunión:
+- Guillermo Astorga Manzanal
+- Samuel Rodríguez Ares
+
+Se ha comenzado a trabajar en la mejora de la interfaz de Amigos (haciéndola además responsive) y se ha traducido la página de inicio.
+
+# 23/04/2021 
+Asisten a la reunión:
+- Manuel Arroyo García
+- Guillermo Astorga Manzanal
+- Samuel Rodríguez Ares
