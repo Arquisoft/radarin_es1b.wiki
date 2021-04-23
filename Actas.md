@@ -357,8 +357,22 @@ Asisten a la reunión:
 
 Se ha comenzado a trabajar en la mejora de la interfaz de Amigos (haciéndola además responsive) y se ha traducido la página de inicio.
 
+# 22/04/2021 
+Asisten a la reunión:
+- Manuel Arroyo García
+- Guillermo Astorga Manzanal
+- Samuel Rodríguez Ares
+
 # 23/04/2021 
 Asisten a la reunión:
 - Manuel Arroyo García
 - Guillermo Astorga Manzanal
 - Samuel Rodríguez Ares
+- Xurde García Fernández
+- Alejandro Álvarez Varela
+- Alberto Freije Carballo
+
+En esta reunión los integrantes han discutido sobre la nueva funcionalidad de mapas y se ha trabajado en la inclusión de nuevos botones al mapa con diferentes funcionalidades.
+
+Issues abiertas:
+- [#92](https://github.com/Arquisoft/radarin_es1b/issues/92)
