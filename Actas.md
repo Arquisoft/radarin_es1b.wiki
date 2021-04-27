@@ -376,3 +376,36 @@ En esta reunión los integrantes han discutido sobre la nueva funcionalidad de m
 
 Issues abiertas:
 - [#92](https://github.com/Arquisoft/radarin_es1b/issues/92)
+
+# 26/04/2021
+- Manuel Arroyo García
+- Guillermo Astorga Manzanal
+- Samuel Rodríguez Ares
+- Xurde García Fernández
+- Alejandro Álvarez Varela
+- Alberto Freije Carballo
+
+En esta reunión los integrantes terminaron de implementar los botones de las capas del mapa y se diseñó la tarjeta de meetings, así como su lógica para asistir a ellos.
+
+# 27/04/2021
+- Manuel Arroyo García
+- Guillermo Astorga Manzanal
+- Samuel Rodríguez Ares
+- Xurde García Fernández
+- Alejandro Álvarez Varela
+- Alberto Freije Carballo
+- Beatriz Arbizu Ramírez
+
+En esta reunión, se han juntado los cambios de las ramas de chat, mapa y funcionalidades de administrador.
+
+Issues abiertas:
+- [Formatear fechas en mensajes de chat #100](https://github.com/Arquisoft/radarin_es1b/issues/100)
+- [Sección de pruebas en la documentación #101](https://github.com/Arquisoft/radarin_es1b/issues/101)
+- [Manual de usuario en la Wiki #102](https://github.com/Arquisoft/radarin_es1b/issues/102)
+- [Mejorar vista de chats #103](https://github.com/Arquisoft/radarin_es1b/issues/103)
+- [Problema Online/Offline desde navegador movil #104](https://github.com/Arquisoft/radarin_es1b/issues/104)
+- [Mostrar lista de asistentes en los meetings #105](https://github.com/Arquisoft/radarin_es1b/issues/105)
+
+Issues cerradas:
+- [Recuperar meets #82](https://github.com/Arquisoft/radarin_es1b/issues/82) 
+- [El buscar usuarios de la ventana amigos no carga adecuadamente #102](https://github.com/Arquisoft/radarin_es1b/issues/102)
