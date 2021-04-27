@@ -378,6 +378,7 @@ Issues abiertas:
 - [#92](https://github.com/Arquisoft/radarin_es1b/issues/92)
 
 # 26/04/2021
+Asisten a la reunión:
 - Manuel Arroyo García
 - Guillermo Astorga Manzanal
 - Samuel Rodríguez Ares
@@ -387,7 +388,8 @@ Issues abiertas:
 
 En esta reunión los integrantes terminaron de implementar los botones de las capas del mapa y se diseñó la tarjeta de meetings, así como su lógica para asistir a ellos.
 
-# 27/04/2021
+# 27/04/2021 (por la mañana)
+Asisten a la reunión:
 - Manuel Arroyo García
 - Guillermo Astorga Manzanal
 - Samuel Rodríguez Ares
@@ -409,3 +411,14 @@ Issues abiertas:
 Issues cerradas:
 - [Recuperar meets #82](https://github.com/Arquisoft/radarin_es1b/issues/82) 
 - [El buscar usuarios de la ventana amigos no carga adecuadamente #102](https://github.com/Arquisoft/radarin_es1b/issues/102)
+
+# 27/04/2021 (por la noche)
+Asisten a la reunión:
+- Guillermo Astorga Manzanal
+- Samuel Rodríguez Ares
+- Alejandro Álvarez Varela
+
+En esta reunión se ha procedido a actualizar la Wiki y se ha seguido trabajando en la lista de asistentes, así como otros pequeños ajustes.
+
+Issues cerradas:
+[Problema con layers en vista móvil #92](https://github.com/Arquisoft/radarin_es1b/issues/92)
