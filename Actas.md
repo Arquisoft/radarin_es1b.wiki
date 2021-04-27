@@ -421,4 +421,4 @@ Asisten a la reunión:
 En esta reunión se ha procedido a actualizar la Wiki y se ha seguido trabajando en la lista de asistentes, así como otros pequeños ajustes.
 
 Issues cerradas:
-[Problema con layers en vista móvil #92](https://github.com/Arquisoft/radarin_es1b/issues/92)
+- [Problema con layers en vista móvil #92](https://github.com/Arquisoft/radarin_es1b/issues/92)
