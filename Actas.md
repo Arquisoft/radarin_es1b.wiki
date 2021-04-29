@@ -422,3 +422,19 @@ En esta reunión se ha procedido a actualizar la Wiki y se ha seguido trabajando
 
 Issues cerradas:
 - [Problema con layers en vista móvil #92](https://github.com/Arquisoft/radarin_es1b/issues/92)
+
+# 28/04/2021
+Asisten a la reunión:
+- Guillermo Astorga Manzanal
+- Samuel Rodríguez Ares
+
+En esta reunión, se ha completado la implementación de la lista de asistentes para los meets existentes en el mapa.
+
+Issues abiertas:
+- [No es posible refrescar el mapa #106](https://github.com/Arquisoft/radarin_es1b/issues/106)
+
+# 29/04/2021
+Asisten a la reunión:
+- Beatriz Arbizu Ramírez
+- Alberto Freije Carballo
+- Samuel Rodríguez Ares
