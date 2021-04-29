@@ -66,6 +66,8 @@ Geocode https://www.npmjs.com/package/react-geocode
 
 Mapping con react https://egghead.io/courses/mapping-with-react-leaflet-e0e0
 
+Diálogos personalizados con Material UI https://material-ui.com/components/dialogs/#customized-dialogs
+
 ### **Heroku**
 Primeros pasos para desarrollar aplicaciones Node.js en Heroku https://devcenter.heroku.com/articles/getting-started-with-nodejs
 
