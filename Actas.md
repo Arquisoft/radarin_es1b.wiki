@@ -438,3 +438,11 @@ Asisten a la reunión:
 - Beatriz Arbizu Ramírez
 - Alberto Freije Carballo
 - Samuel Rodríguez Ares
+- Guillermo Astorga Manzanal
+- Manuel Arroyo García
+- Alejandro Álvarez Varela
+
+Se han realizado algunos ajustes y se ha trabajado principalmente en las pruebas con Enzyme y Jest.
+
+Issues cerradas:
+- [Formatear fechas en mensajes de chat #99](https://github.com/Arquisoft/radarin_es1b/issues/99)
