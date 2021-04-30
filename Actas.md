@@ -446,3 +446,18 @@ Se han realizado algunos ajustes y se ha trabajado principalmente en las pruebas
 
 Issues cerradas:
 - [Formatear fechas en mensajes de chat #99](https://github.com/Arquisoft/radarin_es1b/issues/99)
+
+# 30/04/2021
+Asisten a la reunión:
+- Alejandro Álvarez Varela
+- Samuel Rodríguez Ares
+- Guillermo Astorga Manzanal
+- Alberto Freije Carballo
+
+En esta reunión se ha procedido a investigar sobre algunas de las issues existentes para ir enfocando posibles soluciones de cara a la entrega final.
+
+Issues abiertas:
+- [Traducción login y logout #109](https://github.com/Arquisoft/radarin_es1b/issues/109)
+
+Issues cerradas:
+- [Traducción login y logout #109](https://github.com/Arquisoft/radarin_es1b/issues/109)
