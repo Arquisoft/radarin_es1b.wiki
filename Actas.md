@@ -314,29 +314,29 @@ Issues abiertos:
 - [Problema con la variable de entorno API_KEY de Geocode #68](https://github.com/Arquisoft/radarin_es1b/issues/68)
 
 Issues cerrados:
-[Front-end de la lista de amigos #44](https://github.com/Arquisoft/radarin_es1b/issues/44)
+- [Front-end de la lista de amigos #44](https://github.com/Arquisoft/radarin_es1b/issues/44)
 
-[Implementar la gestión de amigos (añadir, eliminar) #45](https://github.com/Arquisoft/radarin_es1b/issues/45)
+- [Implementar la gestión de amigos (añadir, eliminar) #45](https://github.com/Arquisoft/radarin_es1b/issues/45)
 
-[Como usuario, quiero gestionar mi lista de amigos. #46](https://github.com/Arquisoft/radarin_es1b/issues/46)
+- [Como usuario, quiero gestionar mi lista de amigos. #46](https://github.com/Arquisoft/radarin_es1b/issues/46)
 
-[Implementar vista perfil de usuario #48](https://github.com/Arquisoft/radarin_es1b/issues/48)
+- [Implementar vista perfil de usuario #48](https://github.com/Arquisoft/radarin_es1b/issues/48)
 
-[No es posible recorrer lista de usuarios #53](https://github.com/Arquisoft/radarin_es1b/issues/53)
+- [No es posible recorrer lista de usuarios #53](https://github.com/Arquisoft/radarin_es1b/issues/53)
 
-[Botón de seguir se actualiza demasiadas veces o deja ed actualziarse. #55](https://github.com/Arquisoft/radarin_es1b/issues/55)
+- [Botón de seguir se actualiza demasiadas veces o deja ed actualziarse. #55](https://github.com/Arquisoft/radarin_es1b/issues/55)
 
-[Refactorizar obtención de lista de amigos #58](https://github.com/Arquisoft/radarin_es1b/issues/58)
+- [Refactorizar obtención de lista de amigos #58](https://github.com/Arquisoft/radarin_es1b/issues/58)
 
-[Problema al acceder al perfil de amigos de SOLID o mediante la etiqueta #66](https://github.com/Arquisoft/radarin_es1b/issues/66)
+- [Problema al acceder al perfil de amigos de SOLID o mediante la etiqueta #66](https://github.com/Arquisoft/radarin_es1b/issues/66)
 
-[Cuando vas al perfil de un amigo y cierras sesion no redirigue a StartPage #67](https://github.com/Arquisoft/radarin_es1b/issues/67)
+- [Cuando vas al perfil de un amigo y cierras sesion no redirigue a StartPage #67](https://github.com/Arquisoft/radarin_es1b/issues/67)
 
-[problema no muestra el nombre de las localizaciones de mis amigos #71](https://github.com/Arquisoft/radarin_es1b/issues/71)
+- [problema no muestra el nombre de las localizaciones de mis amigos #71](https://github.com/Arquisoft/radarin_es1b/issues/71)
 
-[Aceptar peticiones de amistad #72](https://github.com/Arquisoft/radarin_es1b/issues/72)
+- [Aceptar peticiones de amistad #72](https://github.com/Arquisoft/radarin_es1b/issues/72)
 
-[Iniciar sesion con Solid en la aplicación #73](https://github.com/Arquisoft/radarin_es1b/issues/73)
+- [Iniciar sesion con Solid en la aplicación #73](https://github.com/Arquisoft/radarin_es1b/issues/73)
 
 
 # 20/04/2021 
