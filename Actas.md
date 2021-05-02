@@ -461,3 +461,21 @@ Issues abiertas:
 
 Issues cerradas:
 - [Traducción login y logout #109](https://github.com/Arquisoft/radarin_es1b/issues/109)
+
+# 01/05/2021 (por la mañana)
+Asisten a la reunión:
+- Samuel Rodríguez Ares
+- Alejandro Álvarez Varela
+- Manuel Arroyo García
+- Beatriz Arbizu Ramírez
+
+En esta reunión, se continuó trabajando en las prubas y se comenzó a implementar un diálogo para la creación de Meets. También se siguió trabajando en las notificaciones y se implementó una funcionalidad que elimina los Meets pasados del sistema.
+
+# 01/05/2021 (por la noche)
+Asisten a la reunión:
+- Samuel Rodríguez Ares
+- Alejandro Álvarez Varela
+- Guillermo Astorga Manzanal
+- Alberto Freije Carballo
+
+En esta reunión se han resuelto conflictos para introducir cambios en la rama master. También se ha investigado sobre la personalización de las notificaciones (que ya son funcionales).
