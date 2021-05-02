@@ -471,6 +471,9 @@ Asisten a la reunión:
 
 En esta reunión, se continuó trabajando en las prubas y se comenzó a implementar un diálogo para la creación de Meets. También se siguió trabajando en las notificaciones y se implementó una funcionalidad que elimina los Meets pasados del sistema.
 
+Issues abiertas:
+- [Arreglar vulnerabilidades webapp #110](https://github.com/Arquisoft/radarin_es1b/issues/110)
+
 # 01/05/2021 (por la noche)
 Asisten a la reunión:
 - Samuel Rodríguez Ares
@@ -479,3 +482,9 @@ Asisten a la reunión:
 - Alberto Freije Carballo
 
 En esta reunión se han resuelto conflictos para introducir cambios en la rama master. También se ha investigado sobre la personalización de las notificaciones (que ya son funcionales).
+
+Issues abiertas:
+- [Conectar diálogo de creación de Meets con el resto de la aplicación #116](https://github.com/Arquisoft/radarin_es1b/issues/116)
+
+Issues cerradas:
+- [Arreglar vulnerabilidades webapp #110](https://github.com/Arquisoft/radarin_es1b/issues/110)
