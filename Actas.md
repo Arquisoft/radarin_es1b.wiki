@@ -485,6 +485,7 @@ En esta reunión se han resuelto conflictos para introducir cambios en la rama m
 
 Issues abiertas:
 - [Conectar diálogo de creación de Meets con el resto de la aplicación #116](https://github.com/Arquisoft/radarin_es1b/issues/116)
+- [Desaparece la AppBar al utilizar elementos del mapa #117](https://github.com/Arquisoft/radarin_es1b/issues/117)
 
 Issues cerradas:
 - [Arreglar vulnerabilidades webapp #110](https://github.com/Arquisoft/radarin_es1b/issues/110)
