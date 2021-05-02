@@ -502,4 +502,7 @@ Asisten a la reunión:
 Los integrantes han trabajado en una página de inicio renovada, así como en realizar correciones en el chat (y mover su acceso a otra parte de la aplicación), conectar el diálogo de creación de Meet con el resto de, y también se ha comenzado a trabajar en las pruebas de carga, rendimiento y aceptación.
 
 Issues abiertas:
-- [No se muestran las imágenes ni los mapas al utilizar Gatling para las pruebas de carga #123](https://github.com/Arquisoft/radarin_es1b/issues/110)
+- [No se muestran las imágenes ni los mapas al utilizar Gatling para las pruebas de carga #123](https://github.com/Arquisoft/radarin_es1b/issues/123)
+
+Issues cerradas:
+- [El boton de notificaciones no debería mostrarse cuando no estás loggeado #122](https://github.com/Arquisoft/radarin_es1b/issues/122)
