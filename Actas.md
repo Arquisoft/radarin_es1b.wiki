@@ -422,6 +422,7 @@ En esta reunión se ha procedido a actualizar la Wiki y se ha seguido trabajando
 
 Issues cerradas:
 - [Problema con layers en vista móvil #92](https://github.com/Arquisoft/radarin_es1b/issues/92)
+- [El buscar usuarios de la ventana amigos no carga adecuadamente #102](https://github.com/Arquisoft/radarin_es1b/issues/102)
 
 # 28/04/2021
 Asisten a la reunión:
