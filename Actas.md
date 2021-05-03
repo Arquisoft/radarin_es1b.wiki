@@ -507,3 +507,38 @@ Issues abiertas:
 
 Issues cerradas:
 - [El boton de notificaciones no debería mostrarse cuando no estás loggeado #122](https://github.com/Arquisoft/radarin_es1b/issues/122)
+
+# 03/05/2021
+Asisten a la reunión:
+- Samuel Rodríguez Ares
+- Alejandro Álvarez Varela
+- Guillermo Astorga Manzanal
+- Alberto Freije Carballo
+- Beatriz Arbizu Ramírez
+- Manuel Arroyo García
+- Xurde García Fernández
+
+En el día de hoy, los integrantes se han centrado en terminar la página de inicio, solventar algunos errores y probar la aplicación en general en busca de bugs. Así mismo, se ha extendido la presentación, se ha actualizado la documentación y se ha terminado con las pruebas e2e y de carga.
+
+Issues abiertas:
+- [Rediseño página de inicio #125](https://github.com/Arquisoft/radarin_es1b/issues/125)
+- [Test de end To end #126](https://github.com/Arquisoft/radarin_es1b/issues/126)
+- [Puebas de Funcionalidad #127](https://github.com/Arquisoft/radarin_es1b/issues/127)
+- [Error salta la pagina inicial al visitar el perfil de un amigo #129](https://github.com/Arquisoft/radarin_es1b/issues/129)
+- [El sistema Offline/Online al entrar en el perfil de un amigo actualiza su última conexión como si el que hubiese entrado es el amigo #130](https://github.com/Arquisoft/radarin_es1b/issues/130)
+- [La vista de buscar usuarios de administrador corta el último usuario de dicha lista #131](https://github.com/Arquisoft/radarin_es1b/issues/131)
+- [Falta configurar la vista de inicio de administrador al acceder como tal #132](https://github.com/Arquisoft/radarin_es1b/issues/132)
+- [Superposición en chat #134](https://github.com/Arquisoft/radarin_es1b/issues/134)
+- [Se banea usuario pero no sale la vista de baneado #135](https://github.com/Arquisoft/radarin_es1b/issues/135)
+- [La NavBar se come partes de las vistas bug #136](https://github.com/Arquisoft/radarin_es1b/issues/136)
+- [Estando baneado te aparecen notificaciones #137](https://github.com/Arquisoft/radarin_es1b/issues/137)
+- [No se crean Meets para algunos usuarios #138](https://github.com/Arquisoft/radarin_es1b/issues/138)
+
+Issues cerradas:
+- [No se muestran las imágenes ni los mapas al utilizar Gatling para las pruebas de carga #123](https://github.com/Arquisoft/radarin_es1b/issues/123)
+- [Error salta la pagina inicial al visitar el perfil de un amigo #129](https://github.com/Arquisoft/radarin_es1b/issues/129)
+- [El sistema Offline/Online al entrar en el perfil de un amigo actualiza su última conexión como si el que hubiese entrado es el amigo #130](https://github.com/Arquisoft/radarin_es1b/issues/130)
+- [La vista de buscar usuarios de administrador corta el último usuario de dicha lista #131](https://github.com/Arquisoft/radarin_es1b/issues/131)
+- [Falta configurar la vista de inicio de administrador al acceder como tal #132](https://github.com/Arquisoft/radarin_es1b/issues/132)
+- [Hay que cambiar la vista de baneo #133](https://github.com/Arquisoft/radarin_es1b/issues/133)
+- [Se banea usuario pero no sale la vista de baneado #135](https://github.com/Arquisoft/radarin_es1b/issues/135)
