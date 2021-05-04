@@ -535,10 +535,13 @@ Issues abiertas:
 - [No se crean Meets para algunos usuarios #138](https://github.com/Arquisoft/radarin_es1b/issues/138)
 
 Issues cerradas:
+- [Mejorar vista de chats #103](https://github.com/Arquisoft/radarin_es1b/issues/123)
 - [No se muestran las imágenes ni los mapas al utilizar Gatling para las pruebas de carga #123](https://github.com/Arquisoft/radarin_es1b/issues/123)
+- [Rediseño página de inicio #125](https://github.com/Arquisoft/radarin_es1b/issues/125)
 - [Error salta la pagina inicial al visitar el perfil de un amigo #129](https://github.com/Arquisoft/radarin_es1b/issues/129)
 - [El sistema Offline/Online al entrar en el perfil de un amigo actualiza su última conexión como si el que hubiese entrado es el amigo #130](https://github.com/Arquisoft/radarin_es1b/issues/130)
 - [La vista de buscar usuarios de administrador corta el último usuario de dicha lista #131](https://github.com/Arquisoft/radarin_es1b/issues/131)
 - [Falta configurar la vista de inicio de administrador al acceder como tal #132](https://github.com/Arquisoft/radarin_es1b/issues/132)
 - [Hay que cambiar la vista de baneo #133](https://github.com/Arquisoft/radarin_es1b/issues/133)
 - [Se banea usuario pero no sale la vista de baneado #135](https://github.com/Arquisoft/radarin_es1b/issues/135)
+- [Optimizar búsqueda pruebas de carga #142](https://github.com/Arquisoft/radarin_es1b/issues/142)
