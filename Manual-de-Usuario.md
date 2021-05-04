@@ -1,6 +1,6 @@
 # Logg:
 ## Registrarse
-Para poder acceder a la aplicación web hay que poseer un POD de Solid.Si no se dispone de un POD se puede crearen el enlace “Crear Cuenta Solid”. 
+Para poder acceder a la aplicación web hay que poseer un POD de Solid. Si no se dispone de un POD se puede crearen el enlace “Crear Cuenta Solid”. 
 
 ![](https://imgur.com/BMzoGciD.png)
 
